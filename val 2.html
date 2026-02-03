@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will you be my valentine</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+        background-color: #0b9ee7;
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+         color: rgb(7, 19, 0);
+            font-weight: bold;
+            font-style: italic;
+    }
+    h2{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+         h3{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+        h4{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+        h5{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+        h6{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+        h7{
+            margin-bottom: 25px;
+            font-size: x-small;
+            color: black;
+            font-style: inherit;
+        }
+
+    button {
+        padding: 14px 28px;
+        font-size: 20px;
+        margin: 10px;
+        cursor: pointer;
+    }
+
+    #imageContainer {
+        display: none;
+        margin-top: 30px;
+    }
+
+    img {
+        width: 90%;
+        max-width: 400px;
+        border-radius: 12px;
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: fixed;
+        bottom: -20px;
+        font-size: 24px;
+        animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+        to {
+            transform: translateY(-100vh);
+            opacity: 0;
+        }
+    }
+
+    /* Heart burst */
+    .burst {
+        position: fixed;
+        font-size: 30px;
+        animation: burst 1s ease-out forwards;
+    }
+
+    @keyframes burst {
+        from {
+            transform: scale(0);
+            opacity: 1;
+        }
+        to {
+            transform: scale(2);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+ <h1>DDAMULIRA FATUMAH ISNT THAT FUNNY MONOLOGUE &#128514</h1>
+    <h2>MY WIFE SAID AM THE CHEAPEST PEESON SHE KNOWS,BUT IM NOT BUYING IT&#129315</h2>
+    <h3>THE DOCTOR GAVE ME A YEAR TO LIVE SO I SHOT HIM WITH MY GUN,GUESS WHO THE JUDGE GAVE 15YEARS&#128517</h3>
+    <h4>I MADE A WEBSITE FOR ORPHANS BUT IT LACKS A HOME PAGE</h4>
+    <h5>WHY CANT DIDDY GO WITHIN 500 METERS OF A SCHOOL;BECAUSE HE IS IN PRISON</h5>
+    <h6>WHY DONT CANNIBALS EAT CLOWNS;BECAUSE THEY TASTE FUNNY</h6>
+    <H7>DARK HUMOR IS LIKE FOOD,NOT EVERYONE GETS IT&#128557</H7>
+
+<button id="yesBtn">YES</button>
+<button id="noBtn">NO</button>
+
+<div id="imageContainer">
+    <img src="TITI.JPEG" alt="fun image">
+        
+</div>
+</div>
+
+<script>
+alert("JUST FOR YOU");
+
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const imageContainer = document.getElementById("imageContainer");
+
+
+/* YES click */
+yesBtn.addEventListener("click", function() {
+    imageContainer.style.display = "block";
+});
+
+/* NO click */
+noBtn.addEventListener("click", function() {
+    noBtn.style.display = "none";
+});
+
+/* Floating hearts */
+function floatingHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.textContent = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(floatingHeart, 300);
+
+/* Heart burst */
+function heartBurst() {
+    for (let i = 0; i < 20; i++) {
+        const heart = document.createElement("div");
+        heart.className = "burst";
+        heart.textContent = "❤️";
+        heart.style.left = 50 + (Math.random() * 40 - 20) + "vw";
+        heart.style.top = 50 + (Math.random() * 40 - 20) + "vh";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 1000);
+    }
+}
+</script>
+
+</body>
+</html>
